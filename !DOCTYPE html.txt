@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio website of Sri Sharmilaa Munirathinam Giridharan - Cybersecurity, AWS Cloud & DevOps Enthusiast" />
+  <title>Sri Sharmilaa Munirathinam Giridharan | Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #4f46e5;
+      color: #fff;
+      padding: 2rem;
+      text-align: center;
+    }
+    header h1 { margin: 0; font-size: 2rem; }
+    header p { margin: 0.5rem 0; }
+    nav {
+      background: #3730a3;
+      padding: 1rem;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section { padding: 2rem; max-width: 900px; margin: auto; }
+    h2 { color: #4f46e5; border-bottom: 2px solid #ddd; padding-bottom: 0.5rem; }
+    ul { list-style: none; padding: 0; }
+    li { margin: 0.5rem 0; }
+    .card {
+      background: #fff;
+      padding: 1rem;
+      margin: 1rem 0;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    footer {
+      background: #4f46e5;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+    }
+    .skills span {
+      display: inline-block;
+      background: #e0e7ff;
+      color: #1e1b4b;
+      padding: 0.4rem 0.8rem;
+      margin: 0.3rem;
+      border-radius: 20px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Sri Sharmilaa Munirathinam Giridharan</h1>
+    <p>Cybersecurity, AWS Cloud & DevOps Enthusiast</p>
+    <p>Immediate joiner skilled in Cybersecurity, Cloud, DevOps, and Networking.</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#internships">Internships</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#workshops">Workshops</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Immediate joiner having good knowledge on working with Cyber security, AWS Cloud & DevOps. Experienced with Networking, AWS Cloud and DevOps platforms. Skilled in Kubernetes, Terraform, Docker, Jenkins, Bash, and Groovy scripting. Proficient in managing Linux, Ubuntu, and Windows environments. Hands-on with AWS Cloud services (Core & Enhancement Services).</p>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="card">
+      <p><strong>B.Sc Information Science and Cyber Forensics</strong> – 2020–2023 (Full Time)</p>
+      <p>Class XII – CBSE, 2019</p>
+      <p>Class X – CBSE, 2017</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <span>Nmap</span>
+      <span>Ansible</span>
+      <span>Terraform</span>
+      <span>Docker</span>
+      <span>Kubernetes</span>
+      <span>Jenkins</span>
+      <span>Git</span>
+      <span>GitHub</span>
+      <span>Maven</span>
+      <span>Apache Tomcat</span>
+      <span>AWS</span>
+      <span>Bash</span>
+      <span>Groovy</span>
+      <span>CloudWatch</span>
+      <span>Splunk</span>
+      <span>Prometheus</span>
+      <span>Grafana</span>
+      <span>Linux</span>
+      <span>Ubuntu</span>
+      <span>Windows</span>
+      <span>SonarQube</span>
+    </div>
+  </section>
+
+  <section id="internships">
+    <h2>Internships</h2>
+    <div class="card">
+      <p><strong>Prodigy InfoTech</strong> – Cybersecurity (May 2024)</p>
+    </div>
+    <div class="card">
+      <p><strong>CyberDosti</strong> – Cybersecurity & Ethical Hacking (Apr–May 2024)</p>
+    </div>
+    <div class="card">
+      <p><strong>Cyber Secured India</strong> – Digital Internship (Sept–Dec)</p>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <ul>
+      <li>AWS & DevOps – Greens Technologies (2023)</li>
+      <li>Linux – Great Learning Academy</li>
+      <li>Network Security – Great Learning</li>
+      <li>Ethical Hacking Essentials – EC-Council (2024)</li>
+      <li>Google Analytics Individual Qualification (Intermediate)</li>
+      <li>Network Technician Career Path – Cisco Networking Academy (Intermediate)</li>
+    </ul>
+  </section>
+
+  <section id="workshops">
+    <h2>Workshops</h2>
+    <ul>
+      <li>Cyber Security: Issues and Trends – University of Madras (Nov 2022)</li>
+      <li>Cyber Security for Cloud Storage – SRM Institute (Feb 2023)</li>
+      <li>Cyber Security in Post-Quantum World – SRM Institute (Feb 2023)</li>
+      <li>Ethical Hacking Megamind – Nikistian Media (Jan 2024)</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:srisharmilaamg@gmail.com">srisharmilaamg@gmail.com</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/sri-sharmilaa-giridharan/" target="_blank">linkedin.com/in/sri-sharmilaa-giridharan</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Sri Sharmilaa Munirathinam Giridharan. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
